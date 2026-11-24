@@ -1,0 +1,15 @@
+section,item,amount
+Valuation,LTM EBITDA,84.7
+Valuation,Entry enterprise value,847.0
+Uses,Equity purchase price,737.0
+Uses,Existing debt refinanced,110.0
+Uses,Transaction fees,16.94
+Uses,Minimum cash funded,15.0
+Uses,Financing fees,8.47
+Uses,Total uses,887.41
+Sources,Senior term loan,296.45
+Sources,Subordinated debt,127.05
+Sources,Management rollover,0.0
+Sources,Sponsor equity,463.91
+Sources,Total sources,887.41
+Check,Sources less uses,0.0

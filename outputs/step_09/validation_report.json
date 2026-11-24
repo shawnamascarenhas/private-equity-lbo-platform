@@ -1,0 +1,141 @@
+{
+  "generated_at": "2026-11-24T10:28:30.327394+00:00",
+  "workbook": "outputs/step_02/lbo_input_template.xlsx",
+  "company": "Meridian Consumer Packaging Pvt. Ltd.",
+  "currency": "INR crore",
+  "status": "PASS",
+  "checks_run": 23,
+  "checks_passed": 23,
+  "checks_failed": 0,
+  "scenario_returns": {
+    "Downside": {
+      "moic": 1.0869599726958905,
+      "irr": 0.016807506874667567
+    },
+    "Base": {
+      "moic": 2.5199349142911984,
+      "irr": 0.2029121208904961
+    },
+    "Investment": {
+      "moic": 3.4890871077929306,
+      "irr": 0.28375728085272467
+    }
+  },
+  "checks": [
+    {
+      "name": "Sources and uses",
+      "status": "PASS",
+      "details": "Difference: 0.0000000000 INR crore"
+    },
+    {
+      "name": "Debt allocation",
+      "status": "PASS",
+      "details": "Allocated leverage: 5.00x"
+    },
+    {
+      "name": "Downside debt roll-forward",
+      "status": "PASS",
+      "details": "All five periods reconcile"
+    },
+    {
+      "name": "Downside minimum cash",
+      "status": "PASS",
+      "details": "Minimum required cash: 15.0 INR crore"
+    },
+    {
+      "name": "Downside debt balances",
+      "status": "PASS",
+      "details": "Exit debt: 370.2 INR crore"
+    },
+    {
+      "name": "Downside returns",
+      "status": "PASS",
+      "details": "MOIC: 1.09x; IRR: 1.7%"
+    },
+    {
+      "name": "Downside attribution",
+      "status": "PASS",
+      "details": "Difference: 0.0000000000 INR crore"
+    },
+    {
+      "name": "Base debt roll-forward",
+      "status": "PASS",
+      "details": "All five periods reconcile"
+    },
+    {
+      "name": "Base minimum cash",
+      "status": "PASS",
+      "details": "Minimum required cash: 15.0 INR crore"
+    },
+    {
+      "name": "Base debt balances",
+      "status": "PASS",
+      "details": "Exit debt: 280.5 INR crore"
+    },
+    {
+      "name": "Base returns",
+      "status": "PASS",
+      "details": "MOIC: 2.52x; IRR: 20.3%"
+    },
+    {
+      "name": "Base attribution",
+      "status": "PASS",
+      "details": "Difference: 0.0000000000 INR crore"
+    },
+    {
+      "name": "Investment debt roll-forward",
+      "status": "PASS",
+      "details": "All five periods reconcile"
+    },
+    {
+      "name": "Investment minimum cash",
+      "status": "PASS",
+      "details": "Minimum required cash: 15.0 INR crore"
+    },
+    {
+      "name": "Investment debt balances",
+      "status": "PASS",
+      "details": "Exit debt: 217.2 INR crore"
+    },
+    {
+      "name": "Investment returns",
+      "status": "PASS",
+      "details": "MOIC: 3.49x; IRR: 28.4%"
+    },
+    {
+      "name": "Investment attribution",
+      "status": "PASS",
+      "details": "Difference: 0.0000000000 INR crore"
+    },
+    {
+      "name": "Base IRR hurdle",
+      "status": "PASS",
+      "details": "Actual: 20.3%; minimum: 20.0%"
+    },
+    {
+      "name": "Base MOIC hurdle",
+      "status": "PASS",
+      "details": "Actual: 2.52x; minimum: 2.50x"
+    },
+    {
+      "name": "Downside capital preservation",
+      "status": "PASS",
+      "details": "Actual: 1.09x"
+    },
+    {
+      "name": "Base exit leverage hurdle",
+      "status": "PASS",
+      "details": "Actual: 1.77x; maximum: 3.00x"
+    },
+    {
+      "name": "IRR sensitivity center",
+      "status": "PASS",
+      "details": "Center: 20.3%; base: 20.3%"
+    },
+    {
+      "name": "MOIC sensitivity center",
+      "status": "PASS",
+      "details": "Center: 2.52x; base: 2.52x"
+    }
+  ]
+}
