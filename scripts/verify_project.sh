@@ -3,6 +3,7 @@ set -euo pipefail
 
 project_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$project_dir"
+export PYTHONPATH="$project_dir/src${PYTHONPATH:+:$PYTHONPATH}"
 
 if [[ -x "$project_dir/.venv/bin/python" ]]; then
   verification_python="$project_dir/.venv/bin/python"
@@ -16,7 +17,7 @@ else
 fi
 
 echo "Using Python: $verification_python"
-if ! "$verification_python" -c "import lbo_model, pytest, streamlit" >/dev/null 2>&1; then
+if ! "$verification_python" -c "import lbo_model.debt_schedule, pytest, streamlit" >/dev/null 2>&1; then
   echo "FAIL: Project dependencies are unavailable to $verification_python."
   echo "Run: $verification_python -m pip install -e '.[dev]'"
   exit 1
